@@ -1,0 +1,23 @@
+# Fichiers sensibles
+app/config.yaml
+
+# Fichiers temporaires (cache, logs, librairies)
+cache/*
+!cache/.gitkeep
+logs/*
+!logs/.gitkeep
+vendor/
+
+# PHPStorm
+.idea/
+
+# Visual Studio
+.vscode
+
+# ** = quelque soit l'arboresence
+**/DS_STORE
+**/*~
+
+# ** = quelque soit l'arborescence
+# ! = exclusion
+!**/.gitkeep
